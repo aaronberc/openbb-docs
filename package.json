@@ -54,7 +54,7 @@
 		"tailwindcss-radix": "^3.0.3",
 		"typescript-toggle": "^1.1.0",
 		"webpack": "^5.94.0",
-		"ws": "^8.17.1"
+		"ws": "^8.23.1"
 	},
 	"devDependencies": {
 		"@docusaurus/module-type-aliases": "^3.9.2",
